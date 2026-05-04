@@ -1,0 +1,15 @@
+{
+  "project": "synthetic_mine_throughput_v0915_cold02",
+  "skill_name": "shipoftheseus:theseus-orchestrator",
+  "skill_version": "0.9.16",
+  "harness_version": "v0.9.16",
+  "started_at": "2026-05-04T00:00:00Z",
+  "branch": "submission/2026-05-04-shipoftheseus-v0915-cold02",
+  "benchmark_id": "001_synthetic_mine_throughput",
+  "submission_dir": "submissions/2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02",
+  "grade_initial_assessment": "G3",
+  "model": "claude-opus-4-7",
+  "harness_label": "claude-code",
+  "run_tag": "shipoftheseus-v0915-cold02",
+  "notes": "Cold-02 attempt — re-running benchmark 001 under shipoftheseus v0.9.16 harness. Cold02 = second cold attempt at 0915."
+}

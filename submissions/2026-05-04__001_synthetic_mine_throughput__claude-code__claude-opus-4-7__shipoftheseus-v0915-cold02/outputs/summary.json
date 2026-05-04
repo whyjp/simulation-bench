@@ -1,0 +1,229 @@
+{
+  "benchmark_id": "001_synthetic_mine_throughput",
+  "scenarios": {
+    "baseline": {
+      "replications": 30,
+      "shift_length_hours": 8.0,
+      "total_tonnes_mean": 12520.0,
+      "total_tonnes_ci95_low": 12449.6962,
+      "total_tonnes_ci95_high": 12590.3038,
+      "tonnes_per_hour_mean": 1565.0,
+      "tonnes_per_hour_ci95_low": 1556.212,
+      "tonnes_per_hour_ci95_high": 1573.788,
+      "average_cycle_time_min": 29.7047,
+      "truck_utilisation_mean": 0.7857,
+      "loader_utilisation": {
+        "L_N": 0.6624,
+        "L_S": 0.755
+      },
+      "crusher_utilisation": 0.916,
+      "average_loader_queue_time_min": 2.1509,
+      "average_crusher_queue_time_min": 3.4171,
+      "top_bottlenecks": [
+        {
+          "resource": "edge_E03_UP",
+          "mean_wait_time_min": 10.844
+        },
+        {
+          "resource": "crusher_queue",
+          "mean_wait_time_min": 3.417
+        },
+        {
+          "resource": "loader_queue_overall",
+          "mean_wait_time_min": 2.151
+        }
+      ]
+    },
+    "trucks_4": {
+      "replications": 30,
+      "shift_length_hours": 8.0,
+      "total_tonnes_mean": 7686.6667,
+      "total_tonnes_ci95_low": 7654.5401,
+      "total_tonnes_ci95_high": 7718.7933,
+      "tonnes_per_hour_mean": 960.8333,
+      "tonnes_per_hour_ci95_low": 956.8175,
+      "tonnes_per_hour_ci95_high": 964.8492,
+      "average_cycle_time_min": 24.3584,
+      "truck_utilisation_mean": 0.9325,
+      "loader_utilisation": {
+        "L_N": 0.3207,
+        "L_S": 0.5162
+      },
+      "crusher_utilisation": 0.5586,
+      "average_loader_queue_time_min": 0.6742,
+      "average_crusher_queue_time_min": 0.6584,
+      "top_bottlenecks": [
+        {
+          "resource": "edge_E03_UP",
+          "mean_wait_time_min": 4.508
+        },
+        {
+          "resource": "loader_queue_overall",
+          "mean_wait_time_min": 0.674
+        },
+        {
+          "resource": "crusher_queue",
+          "mean_wait_time_min": 0.658
+        }
+      ]
+    },
+    "trucks_12": {
+      "replications": 30,
+      "shift_length_hours": 8.0,
+      "total_tonnes_mean": 12830.0,
+      "total_tonnes_ci95_low": 12742.7585,
+      "total_tonnes_ci95_high": 12917.2415,
+      "tonnes_per_hour_mean": 1603.75,
+      "tonnes_per_hour_ci95_low": 1592.8448,
+      "tonnes_per_hour_ci95_high": 1614.6552,
+      "average_cycle_time_min": 42.8886,
+      "truck_utilisation_mean": 0.5595,
+      "loader_utilisation": {
+        "L_N": 0.7015,
+        "L_S": 0.7892
+      },
+      "crusher_utilisation": 0.9395,
+      "average_loader_queue_time_min": 2.8683,
+      "average_crusher_queue_time_min": 14.7868,
+      "top_bottlenecks": [
+        {
+          "resource": "edge_E03_UP",
+          "mean_wait_time_min": 17.121
+        },
+        {
+          "resource": "crusher_queue",
+          "mean_wait_time_min": 14.787
+        },
+        {
+          "resource": "loader_queue_overall",
+          "mean_wait_time_min": 2.868
+        }
+      ]
+    },
+    "ramp_upgrade": {
+      "replications": 30,
+      "shift_length_hours": 8.0,
+      "total_tonnes_mean": 12653.3333,
+      "total_tonnes_ci95_low": 12568.5609,
+      "total_tonnes_ci95_high": 12738.1058,
+      "tonnes_per_hour_mean": 1581.6667,
+      "tonnes_per_hour_ci95_low": 1571.0701,
+      "tonnes_per_hour_ci95_high": 1592.2632,
+      "average_cycle_time_min": 29.4193,
+      "truck_utilisation_mean": 0.7881,
+      "loader_utilisation": {
+        "L_N": 0.6671,
+        "L_S": 0.7536
+      },
+      "crusher_utilisation": 0.92,
+      "average_loader_queue_time_min": 2.4098,
+      "average_crusher_queue_time_min": 3.3057,
+      "top_bottlenecks": [
+        {
+          "resource": "crusher_queue",
+          "mean_wait_time_min": 3.306
+        },
+        {
+          "resource": "loader_queue_overall",
+          "mean_wait_time_min": 2.41
+        },
+        {
+          "resource": "edge_E09_TO_LOAD_S",
+          "mean_wait_time_min": 0.632
+        }
+      ]
+    },
+    "crusher_slowdown": {
+      "replications": 30,
+      "shift_length_hours": 8.0,
+      "total_tonnes_mean": 6490.0,
+      "total_tonnes_ci95_low": 6429.2732,
+      "total_tonnes_ci95_high": 6550.7268,
+      "tonnes_per_hour_mean": 811.25,
+      "tonnes_per_hour_ci95_low": 803.6592,
+      "tonnes_per_hour_ci95_high": 818.8408,
+      "average_cycle_time_min": 55.6602,
+      "truck_utilisation_mean": 0.5042,
+      "loader_utilisation": {
+        "L_N": 0.3311,
+        "L_S": 0.4333
+      },
+      "crusher_utilisation": 0.9473,
+      "average_loader_queue_time_min": 0.549,
+      "average_crusher_queue_time_min": 26.873,
+      "top_bottlenecks": [
+        {
+          "resource": "crusher_queue",
+          "mean_wait_time_min": 26.873
+        },
+        {
+          "resource": "edge_E03_UP",
+          "mean_wait_time_min": 10.695
+        },
+        {
+          "resource": "loader_queue_overall",
+          "mean_wait_time_min": 0.549
+        }
+      ]
+    },
+    "ramp_closed": {
+      "replications": 30,
+      "shift_length_hours": 8.0,
+      "total_tonnes_mean": 12440.0,
+      "total_tonnes_ci95_low": 12379.0756,
+      "total_tonnes_ci95_high": 12500.9244,
+      "tonnes_per_hour_mean": 1555.0,
+      "tonnes_per_hour_ci95_low": 1547.3845,
+      "tonnes_per_hour_ci95_high": 1562.6155,
+      "average_cycle_time_min": 29.9133,
+      "truck_utilisation_mean": 0.7864,
+      "loader_utilisation": {
+        "L_N": 0.6587,
+        "L_S": 0.7529
+      },
+      "crusher_utilisation": 0.9083,
+      "average_loader_queue_time_min": 2.5006,
+      "average_crusher_queue_time_min": 3.3633,
+      "top_bottlenecks": [
+        {
+          "resource": "crusher_queue",
+          "mean_wait_time_min": 3.363
+        },
+        {
+          "resource": "loader_queue_overall",
+          "mean_wait_time_min": 2.501
+        },
+        {
+          "resource": "edge_E09_TO_LOAD_S",
+          "mean_wait_time_min": 0.641
+        }
+      ]
+    }
+  },
+  "key_assumptions": [
+    "Truck payload is fixed at 100 t per cycle (from trucks.csv).",
+    "Loading and dumping times follow truncated normals with mean/sd from CSV; floor at 10% of mean.",
+    "Travel-time noise is multiplicative truncated normal with CV 0.10 (per scenario YAML), floor 10% of base.",
+    "Loaded trucks travel at loaded_speed_factor \u00d7 max_edge_speed; empty trucks at empty_speed_factor.",
+    "Edges with capacity < 999 are modelled as SimPy Resource(capacity=int) shared across both directions only when explicitly the same edge_id; here the supplied edges already split UP/DOWN as separate ids.",
+    "Routing uses time-weighted shortest path on the open subgraph, recomputed once per scenario at startup.",
+    "Closed edges (`closed: true` after override) are removed from the routing graph.",
+    "Tonnes are accounted only on dump_end events at the scenario.dump_destination (CRUSH); waste dumps are not modelled in the baseline routing.",
+    "Random seeds are deterministic: base_seed + scenario_index*1_000_003 + replication_index."
+  ],
+  "model_limitations": [
+    "Truck breakdowns, fuelling, and operator shift changes are not modelled.",
+    "Maintenance bay (MAINT node) and waste dump are present in the data but not used by the dispatch policy in these scenarios.",
+    "Speed factors apply uniformly along an edge \u2014 no within-edge acceleration/deceleration model.",
+    "Capacity-constrained edges block FIFO via SimPy Resource queues; in reality, passing bays could permit limited overtaking.",
+    "Routing is recomputed once per scenario; trucks do not re-plan if a queue spike makes a different path preferable mid-shift.",
+    "Truck utilisation uses a simple (shift - queue_wait) / shift definition that treats travel time as productive."
+  ],
+  "additional_scenarios_proposed": [
+    {
+      "scenario_id": "double_crusher",
+      "purpose": "Hypothetical second crusher to test whether the crusher itself or the ramp is the dominant bottleneck.",
+      "rationale": "If throughput rises substantially with two crushers, the dump face is the constraint; if not, the ramp dominates."
+    }
+  ]
+}

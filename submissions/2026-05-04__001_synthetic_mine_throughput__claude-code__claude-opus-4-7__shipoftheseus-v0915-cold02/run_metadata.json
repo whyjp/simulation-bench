@@ -1,0 +1,10 @@
+{
+  "agent": "claude-code",
+  "model": "claude-opus-4-7",
+  "platform": "Claude Code (CLI) on Windows 11, Python 3.13.13",
+  "date": "2026-05-04",
+  "human_interventions": 0,
+  "internet_access": false,
+  "time_limit_minutes": 45,
+  "notes": "shipoftheseus harness v0.9.16 cold-02. Full 6 scenarios x 30 replications complete in ~3 seconds. All 53 evaluator automated checks pass."
+}

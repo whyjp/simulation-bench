@@ -1,0 +1,92 @@
+{
+  "command": "python run_experiment.py",
+  "submission_dir": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02",
+  "started_at": "2026-05-04T13:42:07.561869+00:00",
+  "ended_at": "2026-05-04T13:42:11.371171+00:00",
+  "runtime_seconds": 3.809289,
+  "timed_out": false,
+  "return_code": 0,
+  "stdout_tail": "Loading topology from D:\\github\\simulation-bench\\benchmarks\\001_synthetic_mine_throughput\\data ...\n  nodes: 14  edges: 34  trucks: 12  loaders: 2  dump_points: 2\n[1/6] baseline: 30 reps \u00d7 480 min, trucks=8\n  done in 0.4s; mean tonnes = 12520.0\n[2/6] trucks_4: 30 reps \u00d7 480 min, trucks=4\n  done in 0.2s; mean tonnes = 7686.7\n[3/6] trucks_12: 30 reps \u00d7 480 min, trucks=12\n  done in 0.4s; mean tonnes = 12830.0\n[4/6] ramp_upgrade: 30 reps \u00d7 480 min, trucks=8\n  done in 0.4s; mean tonnes = 12653.3\n[5/6] crusher_slowdown: 30 reps \u00d7 480 min, trucks=8\n  done in 0.2s; mean tonnes = 6490.0\n[6/6] ramp_closed: 30 reps \u00d7 480 min, trucks=8\n  done in 0.4s; mean tonnes = 12440.0\nAll scenarios complete in 2.7s. Outputs in D:\\github\\simulation-bench\\submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\outputs/\n",
+  "stderr_tail": "",
+  "loc": {
+    "python_file_count": 9,
+    "total_lines": 1184,
+    "code_lines": 982,
+    "comment_lines": 27,
+    "blank_lines": 175,
+    "files": [
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\run_experiment.py",
+        "total_lines": 143,
+        "code_lines": 115,
+        "comment_lines": 2,
+        "blank_lines": 26
+      },
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\mine_sim\\experiment.py",
+        "total_lines": 32,
+        "code_lines": 25,
+        "comment_lines": 0,
+        "blank_lines": 7
+      },
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\mine_sim\\io_outputs.py",
+        "total_lines": 113,
+        "code_lines": 99,
+        "comment_lines": 0,
+        "blank_lines": 14
+      },
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\mine_sim\\metrics.py",
+        "total_lines": 123,
+        "code_lines": 105,
+        "comment_lines": 0,
+        "blank_lines": 18
+      },
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\mine_sim\\model.py",
+        "total_lines": 354,
+        "code_lines": 281,
+        "comment_lines": 24,
+        "blank_lines": 49
+      },
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\mine_sim\\routing.py",
+        "total_lines": 77,
+        "code_lines": 65,
+        "comment_lines": 1,
+        "blank_lines": 11
+      },
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\mine_sim\\scenario.py",
+        "total_lines": 107,
+        "code_lines": 91,
+        "comment_lines": 0,
+        "blank_lines": 16
+      },
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\mine_sim\\topology.py",
+        "total_lines": 232,
+        "code_lines": 199,
+        "comment_lines": 0,
+        "blank_lines": 33
+      },
+      {
+        "path": "submissions\\2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold02\\mine_sim\\__init__.py",
+        "total_lines": 3,
+        "code_lines": 2,
+        "comment_lines": 0,
+        "blank_lines": 1
+      }
+    ]
+  },
+  "files": {
+    "file_count": 13,
+    "by_suffix": {
+      ".json": 2,
+      ".md": 1,
+      ".py": 9,
+      ".txt": 1
+    }
+  }
+}
