@@ -1,0 +1,16 @@
+{
+  "sprint_id": "03",
+  "sprint_goal": "Run measure_run.py + evaluate_submission.py and lock the final scorecard",
+  "started_at_utc": "2026-05-04T11:30:05Z",
+  "guard_thresholds": {
+    "evaluator_pass_rate_min": 1.0,
+    "behavioural_check_min_pass": 6,
+    "regression_relative_max": 0.02
+  },
+  "scope": [
+    "Invoke harness/measure_run.py",
+    "Invoke harness/evaluate_submission.py",
+    "Confirm 53/53 automated checks + 6/6 behavioural",
+    "Write submission.yaml, TRACE_POINTER.md, token_usage.json"
+  ]
+}

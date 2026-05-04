@@ -1,0 +1,27 @@
+{
+  "sprint_id": "03",
+  "result": "green",
+  "ended_at_utc": "2026-05-04T11:32:00Z",
+  "metrics": {
+    "tests_passed": 12,
+    "tests_skipped": 0,
+    "tests_failed": 0,
+    "experiment_runtime_seconds": 4.799739,
+    "experiment_return_code": 0,
+    "evaluator_pass_rate": 1.0,
+    "evaluator_passed": 53,
+    "evaluator_total": 53,
+    "behavioural_checks_passed": 6,
+    "behavioural_checks_total": 6,
+    "notes": "Final scorecard: 53/53 automated, 6/6 behavioural, runtime 4.8s, code_lines 1025, file_count 33. Matches v0914 perfect score; widens bottleneck output (capacity-bounded edges), adds schema validation, multi-stream RNG, and a second proposed scenario."
+  },
+  "scenario_total_tonnes_means": {
+    "baseline": 12973.3,
+    "trucks_4": 7916.7,
+    "trucks_12": 13496.7,
+    "ramp_upgrade": 13020.0,
+    "crusher_slowdown": 6860.0,
+    "ramp_closed": 12990.0
+  },
+  "regressions": []
+}

@@ -1,0 +1,26 @@
+submission_id: 2026-05-04__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__shipoftheseus-v0915-cold01
+date: 2026-05-04
+benchmark_id: 001_synthetic_mine_throughput
+harness:
+  name: claude-code
+  version: "1M-context"
+  notes: "Claude Code with the ShipofTheseus theseus-orchestrator skill v0.9.15. 15-phase autonomous workflow with 3-universe tournament selection, multi-stream RNG, capacity-bounded-edge bottleneck reporting, schema-validated summary.json, and analytical-bound cross-validation."
+model:
+  name: claude-opus-4-7
+  vendor: anthropic
+  notes: "1M context window; default thinking budget"
+run_tag: shipoftheseus-v0915-cold01
+operator: whyjp
+status: complete
+intervention:
+  category: autonomous
+  notes: "Phase-04-only interrupt policy honoured; all phase-04 answers were pre-baked by the caller spec (cold-mode benchmark invocation). No human ack during the autonomous run. Valid categories: autonomous|hints|manual_repair|failed|unrecorded."
+constraints_followed:
+  internet_access: false
+  max_wall_clock_minutes: 90
+  human_interventions_allowed: 0
+  python_version: "3.13"
+  cold_mode: true
+  external_url_visits: 0
+  prior_solution_reference: 0
+notes: "Cold fresh run — no v0914 source code was lifted; only the file inventory and the public scorecard were inspected to set the v0915 differentiator agenda (multi-stream RNG, capacity-bounded-edge bottleneck output, schema-validated summary.json, second proposed scenario). Internal harness traces (phase artefacts, multiverse universes, sprints) live in the upstream repo at .ShipofTheseus/synthetic_mine_throughput_v0915_cold01/."
