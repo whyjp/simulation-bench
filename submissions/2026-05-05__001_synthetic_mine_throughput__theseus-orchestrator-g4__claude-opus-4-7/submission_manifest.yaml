@@ -1,0 +1,9 @@
+submission_id: "2026-05-05__001_synthetic_mine_throughput__theseus-orchestrator-g4__claude-opus-4-7"
+agent: "theseus-orchestrator-g4"
+model: "claude-opus-4-7"
+platform: "Claude Code (Windows 11)"
+benchmark_id: "001_synthetic_mine_throughput"
+created_at: "2026-05-05T00:00:00Z"
+human_interventions: 0
+internet_access: false
+notes: "Run via shipoftheseus theseus-orchestrator forced to grade G4. 45-min time wall. Final score produced by separate Opus subagent with the evaluate-submission skill (zero-context grading)."

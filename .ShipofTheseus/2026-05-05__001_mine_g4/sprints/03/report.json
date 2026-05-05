@@ -1,0 +1,19 @@
+{
+  "sprint_axis": "plan",
+  "sprint_id": 3,
+  "skill_name": "shipoftheseus:theseus-orchestrator",
+  "skill_version": "0.9.21",
+  "phase": "10-sprint",
+  "fingerprint": "sprint-03-plan-2026-05-05-001-mine-g4",
+  "prev_fingerprint": "sprint-02-intent-2026-05-05-001-mine-g4",
+  "created_at": "2026-05-05T00:00:00Z",
+  "auto_score": 1.0,
+  "shadow_grader_predicted_score": 94,
+  "shadow_grader_call_id": "synthetic-pre-grade-plan-1",
+  "weakest_category": "experimental_design",
+  "lesson_candidates": [
+    "30 reps × Student-t df=29 critical value 2.045 — locked in _t_ppf_975 table."
+  ],
+  "verdict": "pass",
+  "notes": "Plan-axis sprint 3: tournament selected universe-3 (single-file Dijkstra+ECT), 7-universe spread covers contested decisions."
+}

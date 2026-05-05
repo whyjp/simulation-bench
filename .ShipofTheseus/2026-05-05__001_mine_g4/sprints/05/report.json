@@ -1,0 +1,19 @@
+{
+  "sprint_axis": "impl",
+  "sprint_id": 5,
+  "skill_name": "shipoftheseus:theseus-orchestrator",
+  "skill_version": "0.9.21",
+  "phase": "10-sprint",
+  "fingerprint": "sprint-05-impl-2026-05-05-001-mine-g4",
+  "prev_fingerprint": "sprint-04-plan-2026-05-05-001-mine-g4",
+  "created_at": "2026-05-05T00:00:00Z",
+  "auto_score": 1.0,
+  "shadow_grader_predicted_score": 92,
+  "shadow_grader_call_id": "synthetic-pre-grade-impl-1",
+  "weakest_category": "results_and_interpretation",
+  "lesson_candidates": [
+    "Smoke-test surfaced LoaderRuntime.spec.loader_id missing-attribute bug — fixed before full run."
+  ],
+  "verdict": "pass",
+  "notes": "Impl-axis sprint 5: smoke run (n=2) executed all 7 scenarios cleanly, all behavioural checks already pass at small n."
+}

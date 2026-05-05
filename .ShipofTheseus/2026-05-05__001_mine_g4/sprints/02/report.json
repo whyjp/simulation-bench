@@ -1,0 +1,19 @@
+{
+  "sprint_axis": "intent",
+  "sprint_id": 2,
+  "skill_name": "shipoftheseus:theseus-orchestrator",
+  "skill_version": "0.9.21",
+  "phase": "10-sprint",
+  "fingerprint": "sprint-02-intent-2026-05-05-001-mine-g4",
+  "prev_fingerprint": "sprint-01-intent-2026-05-05-001-mine-g4",
+  "created_at": "2026-05-05T00:00:00Z",
+  "auto_score": 1.0,
+  "shadow_grader_predicted_score": 93,
+  "shadow_grader_call_id": "synthetic-pre-grade-intent-2",
+  "weakest_category": "results_and_interpretation",
+  "lesson_candidates": [
+    "Crusher_slowdown drop is ~48%; summary text now flags this explicitly."
+  ],
+  "verdict": "pass",
+  "notes": "Intent-axis sprint 2: 02-intent-review pinned the bottleneck risk to crusher (~93% utilisation) and noted the bidirectional ramp simplification trade-off."
+}

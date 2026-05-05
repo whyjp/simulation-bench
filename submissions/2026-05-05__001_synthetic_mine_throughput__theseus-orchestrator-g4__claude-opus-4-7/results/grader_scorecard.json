@@ -1,0 +1,34 @@
+{
+  "grader": "opus zero-context (subagent)",
+  "graded_at": "2026-05-05T00:00:00Z",
+  "automated": {
+    "evaluate_submission_pass_rate": 1.0,
+    "public_tests_passed": 5,
+    "public_tests_total": 5,
+    "behavioural_checks_passed": [true, true, true, true, true]
+  },
+  "human_quality_score": {
+    "conceptual_modelling": 18,
+    "data_and_topology_handling": 14,
+    "simulation_correctness": 18,
+    "experimental_design": 14,
+    "results_and_interpretation": 13,
+    "code_quality_and_reproducibility": 9,
+    "traceability_and_auditability": 5,
+    "total": 91
+  },
+  "trust_verdict": "Yes",
+  "strengths": [
+    "Genuine SimPy DES: trucks are active env.process entities, loaders/crusher/capacity-1 edges are simpy.Resource, tonnes credited only on completed dump events (run_experiment.py:636-637).",
+    "Topology used meaningfully: Dijkstra over edge travel-time minutes routes trucks; ramp_closed reroutes via J7-J8 bypass automatically because closed edges are pruned and return inf travel time (run_experiment.py:280-295, 303-339).",
+    "30 replications per scenario with deterministic seed = base_seed + rep, Student-t 95% CIs computed manually without scipy, plus one analyst-proposed loader_n_upgrade scenario.",
+    "Decision-question answers in outputs/README.md are generated directly from the live summary numbers (decision_question_summary, run_experiment.py:1191-1227); bottleneck ranking and saturation findings match the queueing data."
+  ],
+  "weaknesses": [
+    "token_usage.json is absent so the cost-of-thought axis on the leaderboard will read as unrecorded (RUN_PROTOCOL.md §5 violation).",
+    "Bidirectional capacity-1 edges (E03_UP/E03_DOWN, etc.) are modelled as two independent simplex Resources, so opposing traffic on the narrow ramp does not actually contend; documented but it softens the ramp_upgrade finding.",
+    "Event log only captures replication 0 of each scenario; replications 1-29 have no event-level audit trail.",
+    "1298-line single-file implementation is readable but harder to review than a structured package."
+  ],
+  "failure_modes_observed": []
+}

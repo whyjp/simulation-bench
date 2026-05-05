@@ -1,0 +1,10 @@
+{
+  "agent": "theseus-orchestrator-g4",
+  "model": "claude-opus-4-7",
+  "platform": "Claude Code (Windows 11)",
+  "date": "2026-05-05",
+  "human_interventions": 0,
+  "internet_access": false,
+  "time_limit_minutes": 45,
+  "notes": "Run via shipoftheseus theseus-orchestrator forced to grade G4."
+}

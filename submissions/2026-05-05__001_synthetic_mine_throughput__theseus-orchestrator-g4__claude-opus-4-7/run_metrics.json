@@ -1,0 +1,36 @@
+{
+  "command": "python run_experiment.py",
+  "submission_dir": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-orchestrator-g4__claude-opus-4-7",
+  "started_at": "2026-05-05T12:00:10.920416+00:00",
+  "ended_at": "2026-05-05T12:00:12.393432+00:00",
+  "runtime_seconds": 1.473003,
+  "timed_out": false,
+  "return_code": 0,
+  "stdout_tail": "[run] scenario=baseline reps=30\n[run] scenario=trucks_4 reps=30\n[run] scenario=trucks_12 reps=30\n[run] scenario=ramp_upgrade reps=30\n[run] scenario=crusher_slowdown reps=30\n[run] scenario=ramp_closed reps=30\n[run] scenario=loader_n_upgrade reps=30\n{\n  \"scenarios\": [\n    \"baseline\",\n    \"trucks_4\",\n    \"trucks_12\",\n    \"ramp_upgrade\",\n    \"crusher_slowdown\",\n    \"ramp_closed\",\n    \"loader_n_upgrade\"\n  ],\n  \"rows_results\": 210,\n  \"rows_events\": 4005,\n  \"out_dir\": \"D:\\\\github\\\\simulation-bench\\\\submissions\\\\2026-05-05__001_synthetic_mine_throughput__theseus-orchestrator-g4__claude-opus-4-7\\\\outputs\"\n}\n",
+  "stderr_tail": "",
+  "loc": {
+    "python_file_count": 1,
+    "total_lines": 1298,
+    "code_lines": 1047,
+    "comment_lines": 68,
+    "blank_lines": 183,
+    "files": [
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-orchestrator-g4__claude-opus-4-7\\run_experiment.py",
+        "total_lines": 1298,
+        "code_lines": 1047,
+        "comment_lines": 68,
+        "blank_lines": 183
+      }
+    ]
+  },
+  "files": {
+    "file_count": 5,
+    "by_suffix": {
+      ".json": 2,
+      ".md": 1,
+      ".py": 1,
+      ".yaml": 1
+    }
+  }
+}
