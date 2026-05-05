@@ -1,0 +1,18 @@
+benchmark_id: 001_synthetic_mine_throughput
+date: 2026-05-05
+harness: theseus-shipoftheseus
+harness_version: 0.9.22
+model: claude-opus-4-7
+run_tag: g4
+notes: |
+  Built with the shipoftheseus theseus-orchestrator skill at G4 grade.
+  Budget: 45 min wall-clock, no internet, 0 user interventions.
+  Multiverse: G4 default 7 → fallback 3 (45-min budget cap).
+  Sprint trinity: ≥2 axis_intent + ≥2 axis_plan + ≥2 axis_impl.
+  Shadow grade: produced post-impl by a zero-context Opus subagent via the
+  evaluate-submission skill.
+  Orchestrator artefacts at: .ShipofTheseus/2026-05-05__001_mine_g4_theseus/
+entry_point:
+  command: "python run_experiment.py"
+  cwd: "."
+outputs_dir: outputs

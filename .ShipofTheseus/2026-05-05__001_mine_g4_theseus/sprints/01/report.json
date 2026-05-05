@@ -1,0 +1,12 @@
+{
+  "sprint_id": "01",
+  "axis": "intent",
+  "outcome": "PASS",
+  "shadow_grader_predicted_score": null,
+  "weakest_category": "results_decision_mapping",
+  "lessons": [
+    "Phase 14 handoff must contain explicit Results→Decisions mapping table (HARD-RULE 9.z).",
+    "Shadow grader runs once at phase 14 (zero-context Opus subagent), not at every sprint, due to budget."
+  ],
+  "axis_pass": true
+}

@@ -1,0 +1,8 @@
+{
+  "sprint_id": "02",
+  "axis": "intent",
+  "iteration": 2,
+  "trigger": "fold cold-reader §a..§e into intent/04-* answers",
+  "scope": "Pre-bake all phase 04 answers from user prompt; document autonomy + verification + stack + runtime-prereq.",
+  "budget_share": 0.05
+}

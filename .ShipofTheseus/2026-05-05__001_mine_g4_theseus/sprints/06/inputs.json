@@ -1,0 +1,8 @@
+{
+  "sprint_id": "06",
+  "axis": "impl",
+  "iteration": 2,
+  "trigger": "outputs/README.md + outputs/conceptual_model.md + harness external evaluation",
+  "scope": "Populate README and conceptual_model with actual numbers; run measure_run.py + evaluate_submission.py.",
+  "budget_share": 0.20
+}

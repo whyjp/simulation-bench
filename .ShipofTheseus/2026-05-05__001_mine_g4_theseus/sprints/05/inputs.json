@@ -1,0 +1,8 @@
+{
+  "sprint_id": "05",
+  "axis": "impl",
+  "iteration": 1,
+  "trigger": "phase 08 sub-α/β/γ first-pass implementation",
+  "scope": "Land all T-001..T-011, write tests, run smoke + full benchmark, fix one bug.",
+  "budget_share": 0.30
+}

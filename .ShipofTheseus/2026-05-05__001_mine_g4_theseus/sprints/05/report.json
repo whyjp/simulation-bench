@@ -1,0 +1,17 @@
+{
+  "sprint_id": "05",
+  "axis": "impl",
+  "outcome": "PASS",
+  "axis_pass": true,
+  "bugs_caught": [
+    "truck_proc had a step-6 'return-to-previous-loader' leg that broke the dispatch invariant (next cycle could pick a different loader from a stale current_node, causing KeyError on path_cache lookup). Removed; next cycle now dispatches from CRUSH."
+  ],
+  "smoke_tonnes_per_hour": {"baseline": 1575.0, "trucks_4": 962.5, "trucks_12": 1608.3,
+                            "ramp_upgrade": 1583.3, "crusher_slowdown": 808.3, "ramp_closed": 1533.3},
+  "full_tonnes_per_hour": {"baseline": 1569.6, "trucks_4": 957.9, "trucks_12": 1605.8,
+                           "ramp_upgrade": 1574.6, "crusher_slowdown": 820.4, "ramp_closed": 1544.2},
+  "lessons": [
+    "Behavioural-sanity checks (harness §behavioural_checks) all PASS on first full-run; saturation between 8 and 12 trucks is the most informative result.",
+    "Crusher (not the ramp) is the dominant bottleneck — see crusher_slowdown -48% vs ramp_upgrade 0.3%."
+  ]
+}

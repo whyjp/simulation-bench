@@ -1,0 +1,8 @@
+{
+  "sprint_id": "04",
+  "axis": "plan",
+  "iteration": 2,
+  "trigger": "phase 07 plan-review consolidation",
+  "scope": "Roll up cold-read concerns from each universe into canonical plan; lock RTG-1..RTG-8 mapping.",
+  "budget_share": 0.05
+}

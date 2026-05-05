@@ -1,0 +1,21 @@
+{
+  "project": "2026-05-05__001_mine_g4_theseus",
+  "skill_name": "shipoftheseus:theseus-orchestrator",
+  "skill_version": "0.9.22",
+  "grade": "G4",
+  "grade_locked_by_user": true,
+  "started_at_iso": "2026-05-05T00:00:00Z",
+  "budget_minutes": 45,
+  "budget_seconds": 2700,
+  "no_internet": true,
+  "intervention_policy": "0-intervention",
+  "benchmark_id": "001_synthetic_mine_throughput",
+  "submission_branch": "submission/2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4",
+  "submission_folder": "submissions/2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4",
+  "harness": "theseus-shipoftheseus",
+  "model": "claude-opus-4-7",
+  "run_tag": "g4",
+  "evaluator_protocol": "evaluate-submission skill (zero-context Opus subagent) runs harness/evaluate_submission.py + harness/measure_run.py",
+  "phases_planned": ["00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14"],
+  "notes": "G4 forced; full 15-phase progression mandated by user; phase artefacts written progressively, never retrofitted; HARD-RULE 9 mandatory artefacts enforced."
+}

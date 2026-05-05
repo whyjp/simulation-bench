@@ -1,0 +1,20 @@
+{
+  "sprint_id": "06",
+  "axis": "impl",
+  "outcome": "PASS",
+  "axis_pass": true,
+  "harness_evaluate_submission": {
+    "passed": 53,
+    "total": 53,
+    "pass_rate": 1.000
+  },
+  "harness_measure_run": {
+    "runtime_seconds": 4.89,
+    "return_code": 0,
+    "timed_out": false
+  },
+  "lessons": [
+    "Submission folder includes both `outputs/conceptual_model.md` and `outputs/README.md` — required-file check passes.",
+    "Behavioural sanity 6/6 PASS in the harness."
+  ]
+}

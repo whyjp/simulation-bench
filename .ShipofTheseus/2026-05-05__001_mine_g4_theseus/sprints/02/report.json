@@ -1,0 +1,9 @@
+{
+  "sprint_id": "02",
+  "axis": "intent",
+  "outcome": "PASS",
+  "axis_pass": true,
+  "lessons": [
+    "0-intervention works iff phase 04 answers are pre-baked from the user invocation prompt; this is the only legal interrupt path."
+  ]
+}

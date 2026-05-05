@@ -1,0 +1,106 @@
+{
+  "command": "python run_experiment.py",
+  "submission_dir": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4",
+  "started_at": "2026-05-05T15:13:37.442989+00:00",
+  "ended_at": "2026-05-05T15:13:42.344273+00:00",
+  "runtime_seconds": 4.90122,
+  "timed_out": false,
+  "return_code": 0,
+  "stdout_tail": "[baseline] running 30 reps \u00d7 8 trucks \u00d7 8h shift ...\n[baseline] done. mean tonnes/h = 1568.8\n[trucks_4] running 30 reps \u00d7 4 trucks \u00d7 8h shift ...\n[trucks_4] done. mean tonnes/h = 960.4\n[trucks_12] running 30 reps \u00d7 12 trucks \u00d7 8h shift ...\n[trucks_12] done. mean tonnes/h = 1610.8\n[ramp_upgrade] running 30 reps \u00d7 8 trucks \u00d7 8h shift ...\n[ramp_upgrade] done. mean tonnes/h = 1572.9\n[crusher_slowdown] running 30 reps \u00d7 8 trucks \u00d7 8h shift ...\n[crusher_slowdown] done. mean tonnes/h = 808.8\n[ramp_closed] running 30 reps \u00d7 8 trucks \u00d7 8h shift ...\n[ramp_closed] done. mean tonnes/h = 1540.8\nTotal wall: 3.6s; reps written: 180\n",
+  "stderr_tail": "",
+  "loc": {
+    "python_file_count": 11,
+    "total_lines": 1272,
+    "code_lines": 1040,
+    "comment_lines": 30,
+    "blank_lines": 202,
+    "files": [
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\run_experiment.py",
+        "total_lines": 86,
+        "code_lines": 66,
+        "comment_lines": 2,
+        "blank_lines": 18
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\mine_sim\\data_io.py",
+        "total_lines": 250,
+        "code_lines": 206,
+        "comment_lines": 0,
+        "blank_lines": 44
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\mine_sim\\graph.py",
+        "total_lines": 113,
+        "code_lines": 90,
+        "comment_lines": 0,
+        "blank_lines": 23
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\mine_sim\\invariants.py",
+        "total_lines": 64,
+        "code_lines": 45,
+        "comment_lines": 6,
+        "blank_lines": 13
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\mine_sim\\outputs.py",
+        "total_lines": 202,
+        "code_lines": 177,
+        "comment_lines": 4,
+        "blank_lines": 21
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\mine_sim\\registry.py",
+        "total_lines": 51,
+        "code_lines": 40,
+        "comment_lines": 0,
+        "blank_lines": 11
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\mine_sim\\simulation.py",
+        "total_lines": 162,
+        "code_lines": 130,
+        "comment_lines": 7,
+        "blank_lines": 25
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\mine_sim\\truck.py",
+        "total_lines": 270,
+        "code_lines": 230,
+        "comment_lines": 8,
+        "blank_lines": 32
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\mine_sim\\__init__.py",
+        "total_lines": 3,
+        "code_lines": 2,
+        "comment_lines": 0,
+        "blank_lines": 1
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\tests\\test_invariants.py",
+        "total_lines": 71,
+        "code_lines": 54,
+        "comment_lines": 3,
+        "blank_lines": 14
+      },
+      {
+        "path": "submissions\\2026-05-05__001_synthetic_mine_throughput__theseus-shipoftheseus__claude-opus-4-7__g4\\tests\\__init__.py",
+        "total_lines": 0,
+        "code_lines": 0,
+        "comment_lines": 0,
+        "blank_lines": 0
+      }
+    ]
+  },
+  "files": {
+    "file_count": 15,
+    "by_suffix": {
+      ".json": 2,
+      ".py": 11,
+      ".txt": 1,
+      ".yaml": 1
+    }
+  }
+}

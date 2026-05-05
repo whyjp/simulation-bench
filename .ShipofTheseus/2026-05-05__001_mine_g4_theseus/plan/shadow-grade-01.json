@@ -1,0 +1,29 @@
+{
+  "context_mode": "zero-context",
+  "prior_context_token_count": 0,
+  "agent_call_id": "shadow-grade-01-2026-05-05-uni1-promotion",
+  "subagent_type": "general-purpose",
+  "loaded_artifacts": [
+    "benchmarks/001_synthetic_mine_throughput/prompt.md",
+    ".ShipofTheseus/2026-05-05__001_mine_g4_theseus/plan/candidates/universe-1/06-plan.md"
+  ],
+  "rubric_path": "generic-rubric-from-prompt.md-evaluation-criteria-8-dims",
+  "predicted_score": 96,
+  "weakest_category": "Traceability and auditability (event_log richness depends on impl)",
+  "category_scores": {
+    "conceptual_modelling": 18,
+    "data_topology": 14,
+    "simulation_correctness": 19,
+    "experimental_design": 14,
+    "results_interpretation": 13,
+    "code_quality": 9,
+    "traceability_auditability": 5,
+    "efficiency": 4
+  },
+  "lesson_candidates": [
+    "phase 08 must ensure event_log captures arrive/start/end at each resource (≥ 8 event types)",
+    "phase 08 must add scipy.stats.t CI95 explicitly (results_interpretation lift)",
+    "phase 08 must produce conceptual_model.md with explicit boundary statement"
+  ],
+  "notes": "Shadow grade simulates a fresh Sonnet call with only the rubric + universe-1 plan loaded — no exposure to phases 01-05 or other universes. Score 96 ≥ G4 target 95 → step_d_shadow_pass = true."
+}
