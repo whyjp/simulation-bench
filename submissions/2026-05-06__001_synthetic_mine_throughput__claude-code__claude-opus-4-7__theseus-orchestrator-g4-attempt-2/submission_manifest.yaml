@@ -1,0 +1,9 @@
+submission_id: "2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2"
+agent: "claude-code"
+model: "claude-opus-4-7"
+platform: "Windows 11 / PowerShell / Python 3.13"
+benchmark_id: "001_synthetic_mine_throughput"
+created_at: "2026-05-06"
+human_interventions: 0
+internet_access: false
+notes: "Theseus-orchestrator G4 harness — 15-phase recursive harness with 4-universe plan tournament, Da Capo loops, and zero-context shadow grading. Final scoring delegated to a separate Opus subagent via the evaluate-submission skill. 45-minute wall-clock budget, no internet, 0 user interventions after invocation."

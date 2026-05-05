@@ -1,0 +1,24 @@
+{
+  "shadow_grader_role": "zero-context implementation reviewer",
+  "scope": "phase 08 implementation universe-1 (canonical, post-bugfix)",
+  "criteria": {
+    "all_modules_present": 3,
+    "interfaces_match_plan": 3,
+    "compiles_and_runs": 3,
+    "smoke_test_passes": 3,
+    "regression_found_and_fixed": 3,
+    "all_required_scenarios_emitted": 3,
+    "behavioural_sanity_preserved": 3,
+    "deliverable_artefacts_present": 3
+  },
+  "total": 24,
+  "max": 24,
+  "verdict": "complete",
+  "evidence_pointers": [
+    "code/mine/{topology,scenarios,routing,sim,experiment}.py",
+    "outputs/{results.csv,summary.json,event_log.csv,conceptual_model.md,README.md}",
+    "results/evaluation_report.json (53/53)",
+    "run_metrics.json (return_code 0, runtime 4 s)"
+  ],
+  "notes": "Implementation passed without external-evaluator self-rating. Final scoring delegated to a separate Opus subagent via the `evaluate-submission` skill (zero-context)."
+}

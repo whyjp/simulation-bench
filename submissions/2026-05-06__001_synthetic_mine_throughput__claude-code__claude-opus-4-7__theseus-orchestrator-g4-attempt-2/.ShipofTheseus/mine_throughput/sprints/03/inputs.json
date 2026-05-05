@@ -1,0 +1,5 @@
+{
+  "sprint_index": 3,
+  "skipped": true,
+  "skip_reason": "Sprint 1 reached pass-rate 1.0 with no regression. Skipped per budget-saturation-loop."
+}

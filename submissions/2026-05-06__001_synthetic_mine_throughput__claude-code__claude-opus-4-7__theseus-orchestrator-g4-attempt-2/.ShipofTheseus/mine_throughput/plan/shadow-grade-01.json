@@ -1,0 +1,24 @@
+{
+  "shadow_grader_role": "zero-context plan reviewer",
+  "scope": "phase 06 plan u1 canonical (post-dacapo)",
+  "criteria": {
+    "plan_files_listed": 3,
+    "plan_diagrams": 3,
+    "plan_interfaces_count": 3,
+    "plan_todo_dag_present": 3,
+    "plan_invariants_table": 3,
+    "plan_test_surface_mapping": 3,
+    "plan_error_policy": 3,
+    "plan_implementation_guidance": 3
+  },
+  "total": 24,
+  "max": 24,
+  "verdict": "complete",
+  "notes": "All 8 mandatory plan-body items present in plan/06-plan.md. Cross-universe lessons folded from dacapo-rerun-01.md. No retrofit detected.",
+  "evidence_pointers": [
+    "plan/candidates/universe-1/06-plan.md sections 1..8",
+    "plan/tournament-01.md (4-way table)",
+    "plan/tournament-02.md (re-run)",
+    "plan/dacapo-rerun-01.md (L1..L3)"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "sprint_index": 2,
+  "skipped": true,
+  "skip_reason": "Sprint 1 reached pass-rate 1.0 with no regression; budget-saturation-loop convention permits early stop. Sprints 02 + 03 are recorded as skipped placeholders for HARD-RULE 8 G3+ artefact requirement."
+}

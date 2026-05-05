@@ -202,5 +202,22 @@
     "behavioural_checks_passed": 6,
     "recommendation": "Partially trustworthy",
     "notes": "Behaviourally sound DES with correct bottleneck conclusions; hardcoded absolute data path and missing payload values in event log block plug-and-play reuse."
+  },
+  {
+    "submission_id": "2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2",
+    "reviewer": "opus-subagent",
+    "review_date": "2026-05-06",
+    "conceptual_modelling": 19,
+    "data_topology": 14,
+    "simulation_correctness": 18,
+    "experimental_design": 13,
+    "results_interpretation": 14,
+    "code_quality": 9,
+    "traceability": 5,
+    "automated_checks_passed": 53,
+    "automated_checks_total": 53,
+    "behavioural_checks_passed": 6,
+    "recommendation": "Strong submission",
+    "notes": "Genuine SimPy DES with all 6 scenarios, 30 reps, t-CIs, deterministic seeds, full event log, and quantified Q1-Q6 answers; routing is static and warmup is unjustified but neither blocks decision-support use."
   }
 ]

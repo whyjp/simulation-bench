@@ -1,0 +1,365 @@
+{
+  "benchmark_id": "001_synthetic_mine_throughput",
+  "submission_dir": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2",
+  "outputs_dir": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2\\outputs",
+  "automated_checks": {
+    "passed": 53,
+    "total": 53,
+    "pass_rate": 1.0,
+    "checks": [
+      {
+        "name": "output_exists_conceptual_model.md",
+        "passed": true,
+        "description": "Required output file conceptual_model.md should exist."
+      },
+      {
+        "name": "output_exists_README.md",
+        "passed": true,
+        "description": "Required output file README.md should exist."
+      },
+      {
+        "name": "output_exists_results.csv",
+        "passed": true,
+        "description": "Required output file results.csv should exist."
+      },
+      {
+        "name": "output_exists_summary.json",
+        "passed": true,
+        "description": "Required output file summary.json should exist."
+      },
+      {
+        "name": "output_exists_event_log.csv",
+        "passed": true,
+        "description": "Required output file event_log.csv should exist."
+      },
+      {
+        "name": "summary_has_benchmark_id",
+        "passed": true,
+        "description": "summary.json should include benchmark_id."
+      },
+      {
+        "name": "summary_has_scenarios_object",
+        "passed": true,
+        "description": "summary.json should include a scenarios object."
+      },
+      {
+        "name": "scenario_present_baseline",
+        "passed": true,
+        "description": "summary.json should include scenario baseline."
+      },
+      {
+        "name": "scenario_present_trucks_4",
+        "passed": true,
+        "description": "summary.json should include scenario trucks_4."
+      },
+      {
+        "name": "scenario_present_trucks_12",
+        "passed": true,
+        "description": "summary.json should include scenario trucks_12."
+      },
+      {
+        "name": "scenario_present_ramp_upgrade",
+        "passed": true,
+        "description": "summary.json should include scenario ramp_upgrade."
+      },
+      {
+        "name": "scenario_present_crusher_slowdown",
+        "passed": true,
+        "description": "summary.json should include scenario crusher_slowdown."
+      },
+      {
+        "name": "scenario_present_ramp_closed",
+        "passed": true,
+        "description": "summary.json should include scenario ramp_closed."
+      },
+      {
+        "name": "baseline_has_replications",
+        "passed": true,
+        "description": "baseline should include replications."
+      },
+      {
+        "name": "baseline_has_shift_length_hours",
+        "passed": true,
+        "description": "baseline should include shift_length_hours."
+      },
+      {
+        "name": "baseline_has_total_tonnes_mean",
+        "passed": true,
+        "description": "baseline should include total_tonnes_mean."
+      },
+      {
+        "name": "baseline_has_tonnes_per_hour_mean",
+        "passed": true,
+        "description": "baseline should include tonnes_per_hour_mean."
+      },
+      {
+        "name": "trucks_4_has_replications",
+        "passed": true,
+        "description": "trucks_4 should include replications."
+      },
+      {
+        "name": "trucks_4_has_shift_length_hours",
+        "passed": true,
+        "description": "trucks_4 should include shift_length_hours."
+      },
+      {
+        "name": "trucks_4_has_total_tonnes_mean",
+        "passed": true,
+        "description": "trucks_4 should include total_tonnes_mean."
+      },
+      {
+        "name": "trucks_4_has_tonnes_per_hour_mean",
+        "passed": true,
+        "description": "trucks_4 should include tonnes_per_hour_mean."
+      },
+      {
+        "name": "trucks_12_has_replications",
+        "passed": true,
+        "description": "trucks_12 should include replications."
+      },
+      {
+        "name": "trucks_12_has_shift_length_hours",
+        "passed": true,
+        "description": "trucks_12 should include shift_length_hours."
+      },
+      {
+        "name": "trucks_12_has_total_tonnes_mean",
+        "passed": true,
+        "description": "trucks_12 should include total_tonnes_mean."
+      },
+      {
+        "name": "trucks_12_has_tonnes_per_hour_mean",
+        "passed": true,
+        "description": "trucks_12 should include tonnes_per_hour_mean."
+      },
+      {
+        "name": "ramp_upgrade_has_replications",
+        "passed": true,
+        "description": "ramp_upgrade should include replications."
+      },
+      {
+        "name": "ramp_upgrade_has_shift_length_hours",
+        "passed": true,
+        "description": "ramp_upgrade should include shift_length_hours."
+      },
+      {
+        "name": "ramp_upgrade_has_total_tonnes_mean",
+        "passed": true,
+        "description": "ramp_upgrade should include total_tonnes_mean."
+      },
+      {
+        "name": "ramp_upgrade_has_tonnes_per_hour_mean",
+        "passed": true,
+        "description": "ramp_upgrade should include tonnes_per_hour_mean."
+      },
+      {
+        "name": "crusher_slowdown_has_replications",
+        "passed": true,
+        "description": "crusher_slowdown should include replications."
+      },
+      {
+        "name": "crusher_slowdown_has_shift_length_hours",
+        "passed": true,
+        "description": "crusher_slowdown should include shift_length_hours."
+      },
+      {
+        "name": "crusher_slowdown_has_total_tonnes_mean",
+        "passed": true,
+        "description": "crusher_slowdown should include total_tonnes_mean."
+      },
+      {
+        "name": "crusher_slowdown_has_tonnes_per_hour_mean",
+        "passed": true,
+        "description": "crusher_slowdown should include tonnes_per_hour_mean."
+      },
+      {
+        "name": "ramp_closed_has_replications",
+        "passed": true,
+        "description": "ramp_closed should include replications."
+      },
+      {
+        "name": "ramp_closed_has_shift_length_hours",
+        "passed": true,
+        "description": "ramp_closed should include shift_length_hours."
+      },
+      {
+        "name": "ramp_closed_has_total_tonnes_mean",
+        "passed": true,
+        "description": "ramp_closed should include total_tonnes_mean."
+      },
+      {
+        "name": "ramp_closed_has_tonnes_per_hour_mean",
+        "passed": true,
+        "description": "ramp_closed should include tonnes_per_hour_mean."
+      },
+      {
+        "name": "results_has_scenario_id",
+        "passed": true,
+        "description": "results.csv should include scenario_id."
+      },
+      {
+        "name": "results_has_replication",
+        "passed": true,
+        "description": "results.csv should include replication."
+      },
+      {
+        "name": "results_has_random_seed",
+        "passed": true,
+        "description": "results.csv should include random_seed."
+      },
+      {
+        "name": "results_has_total_tonnes_delivered",
+        "passed": true,
+        "description": "results.csv should include total_tonnes_delivered."
+      },
+      {
+        "name": "results_has_tonnes_per_hour",
+        "passed": true,
+        "description": "results.csv should include tonnes_per_hour."
+      },
+      {
+        "name": "event_log_has_time_min",
+        "passed": true,
+        "description": "event_log.csv should include time_min."
+      },
+      {
+        "name": "event_log_has_replication",
+        "passed": true,
+        "description": "event_log.csv should include replication."
+      },
+      {
+        "name": "event_log_has_scenario_id",
+        "passed": true,
+        "description": "event_log.csv should include scenario_id."
+      },
+      {
+        "name": "event_log_has_truck_id",
+        "passed": true,
+        "description": "event_log.csv should include truck_id."
+      },
+      {
+        "name": "event_log_has_event_type",
+        "passed": true,
+        "description": "event_log.csv should include event_type."
+      },
+      {
+        "name": "trucks_12_gt_trucks_4",
+        "passed": true,
+        "description": "Higher fleet should usually outperform lower fleet."
+      },
+      {
+        "name": "baseline_gt_trucks_4",
+        "passed": true,
+        "description": "Baseline 8-truck case should usually outperform 4-truck case."
+      },
+      {
+        "name": "ramp_upgrade_ge_baseline",
+        "passed": true,
+        "description": "Ramp upgrade should usually improve or maintain throughput."
+      },
+      {
+        "name": "crusher_slowdown_lt_baseline",
+        "passed": true,
+        "description": "Slower crusher should usually reduce throughput."
+      },
+      {
+        "name": "ramp_closed_le_baseline",
+        "passed": true,
+        "description": "Ramp closure should usually not improve throughput."
+      },
+      {
+        "name": "truck_count_saturation_plausible",
+        "passed": true,
+        "description": "Throughput should show some saturation as trucks increase."
+      }
+    ]
+  },
+  "scenario_total_tonnes_means": {
+    "baseline": 12316.666666666666,
+    "trucks_4": 7573.333333333333,
+    "trucks_12": 12733.333333333334,
+    "ramp_upgrade": 12380.0,
+    "crusher_slowdown": 6416.666666666667,
+    "ramp_closed": 12356.666666666666
+  },
+  "quantitative_metrics": {
+    "loc": {
+      "python_file_count": 7,
+      "total_lines": 1096,
+      "code_lines": 934,
+      "comment_lines": 2,
+      "blank_lines": 160,
+      "files": [
+        {
+          "path": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2\\run_experiment.py",
+          "total_lines": 72,
+          "code_lines": 56,
+          "comment_lines": 0,
+          "blank_lines": 16
+        },
+        {
+          "path": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2\\code\\mine\\experiment.py",
+          "total_lines": 298,
+          "code_lines": 258,
+          "comment_lines": 0,
+          "blank_lines": 40
+        },
+        {
+          "path": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2\\code\\mine\\routing.py",
+          "total_lines": 41,
+          "code_lines": 31,
+          "comment_lines": 0,
+          "blank_lines": 10
+        },
+        {
+          "path": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2\\code\\mine\\scenarios.py",
+          "total_lines": 138,
+          "code_lines": 117,
+          "comment_lines": 0,
+          "blank_lines": 21
+        },
+        {
+          "path": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2\\code\\mine\\sim.py",
+          "total_lines": 341,
+          "code_lines": 296,
+          "comment_lines": 2,
+          "blank_lines": 43
+        },
+        {
+          "path": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2\\code\\mine\\topology.py",
+          "total_lines": 206,
+          "code_lines": 176,
+          "comment_lines": 0,
+          "blank_lines": 30
+        },
+        {
+          "path": "D:\\github\\simulation-bench\\submissions\\2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2\\code\\mine\\__init__.py",
+          "total_lines": 0,
+          "code_lines": 0,
+          "comment_lines": 0,
+          "blank_lines": 0
+        }
+      ]
+    },
+    "files": {
+      "file_count": 77,
+      "by_suffix": {
+        ".json": 14,
+        ".jsonl": 1,
+        ".md": 53,
+        ".py": 7,
+        ".txt": 1,
+        ".yaml": 1
+      }
+    },
+    "runtime_seconds": 3.963688,
+    "return_code": 0,
+    "timed_out": false,
+    "token_usage": null
+  },
+  "notes": [
+    "Automated checks are not a substitute for human review.",
+    "Behavioural checks are broad sanity checks, not exact answer keys.",
+    "Token usage is reported only if supplied by the benchmark runner."
+  ]
+}

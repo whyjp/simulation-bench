@@ -1,0 +1,14 @@
+{
+  "sprint_index": 1,
+  "kind": "intent-plan-impl trinity",
+  "trigger": "post-phase-09 first sprint cap",
+  "intent_pointer": "intent/01-intent.md",
+  "plan_pointer": "plan/06-plan.md",
+  "impl_pointer": "impl/08-impl-log.md",
+  "shadow_grade_pointer": "impl/shadow-grade-impl-01.json",
+  "evaluator_report_pointer": "results/evaluation_report.json",
+  "lessons_carry": [
+    "L-Impl-1 SimPy halt-mid-yield → incremental accumulation pattern",
+    "L-Impl-2 ramp-bottleneck framing is misleading — README must explain the ramp-only-on-startup phenomenon"
+  ]
+}

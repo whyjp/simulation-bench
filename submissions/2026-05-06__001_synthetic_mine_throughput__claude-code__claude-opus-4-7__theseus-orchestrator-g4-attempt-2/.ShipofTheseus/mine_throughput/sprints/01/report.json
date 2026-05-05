@@ -1,0 +1,21 @@
+{
+  "sprint_index": 1,
+  "evidence": {
+    "evaluator_pass_rate": 1.0,
+    "evaluator_passed": 53,
+    "evaluator_total": 53,
+    "public_tests_passed": 5,
+    "public_tests_total": 5,
+    "behavioural_checks_passed": 6,
+    "behavioural_checks_total": 6,
+    "run_metrics": {
+      "return_code": 0,
+      "runtime_seconds": 4.0,
+      "timed_out": false
+    }
+  },
+  "score_delta_from_prior_sprint": null,
+  "decision": "stop",
+  "rationale": "Pass rate is already 1.0; further sprint laps would not improve evaluator score. Sprint loop terminates at lap 1 of 3 cap.",
+  "regression_observed": false
+}

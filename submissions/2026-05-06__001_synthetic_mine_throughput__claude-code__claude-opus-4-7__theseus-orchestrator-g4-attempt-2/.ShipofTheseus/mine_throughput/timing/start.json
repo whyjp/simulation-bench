@@ -1,0 +1,30 @@
+{
+  "skill_name": "shipoftheseus:theseus-orchestrator",
+  "skill_version": "0.9.32",
+  "project_name": "mine_throughput",
+  "project_slug": "001_synthetic_mine_throughput",
+  "harness": "claude-code",
+  "model": "claude-opus-4-7",
+  "run_tag": "theseus-orchestrator-g4-attempt-2",
+  "grade_forced": "G4",
+  "grade_assess_pending": false,
+  "started_at": "2026-05-06T00:00:00Z",
+  "submission_dir": "submissions/2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2",
+  "branch": "submissions/2026-05-06__001_synthetic_mine_throughput__claude-code__claude-opus-4-7__theseus-orchestrator-g4-attempt-2",
+  "constraints": {
+    "wall_clock_budget_minutes": 45,
+    "internet_access": false,
+    "human_interventions_allowed": 0,
+    "agent_facing_inputs": [
+      "benchmarks/001_synthetic_mine_throughput/prompt.md",
+      "benchmarks/001_synthetic_mine_throughput/data/"
+    ],
+    "scoring_protocol": "evaluate-submission skill in zero-context Opus subagent runs harness/evaluate_submission.py + harness/measure_run.py + rubric review"
+  },
+  "notes": [
+    "Grade forced to G4 by user — no Q-G1 grade-selection re-prompt.",
+    "Phases 04 interview answers are pre-baked from the user invocation prompt (sprint-17 intent-refresh-post-interview convention).",
+    "Constraint: budget is tight (45min). Phase artefacts are mandatory but bodies may be terse; <!-- budget-truncated --> markers used where appropriate.",
+    "All scoring deferred to zero-context Opus subagent via evaluate-submission skill."
+  ]
+}

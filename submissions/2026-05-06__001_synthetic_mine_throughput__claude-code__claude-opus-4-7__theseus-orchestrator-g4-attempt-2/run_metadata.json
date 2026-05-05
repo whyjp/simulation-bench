@@ -1,0 +1,10 @@
+{
+  "agent": "claude-code",
+  "model": "claude-opus-4-7",
+  "platform": "Windows 11 / PowerShell / Python 3.13",
+  "date": "2026-05-06",
+  "human_interventions": 0,
+  "internet_access": false,
+  "time_limit_minutes": 45,
+  "notes": "Theseus-orchestrator G4 harness, attempt-2. 15-phase recursive harness with 4-universe plan tournament. Final scoring delegated to a separate zero-context Opus subagent via the evaluate-submission skill."
+}
